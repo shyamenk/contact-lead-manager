@@ -1,0 +1,109 @@
+<template>
+    <lightning-card title="Quick Lead Capture" icon-name="standard:lead">
+        <div class="slds-p-around_medium">
+            <template if:false={isSuccess}>
+                <lightning-record-edit-form 
+                    object-api-name="Lead" 
+                    onsuccess={handleSuccess}
+                    onerror={handleError}>
+                    
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <!-- First Name -->
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field field-name="FirstName"></lightning-input-field>
+                        </div>
+                        
+                        <!-- Last Name -->
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field field-name="LastName" required></lightning-input-field>
+                        </div>
+                        
+                        <!-- Company -->
+                        <div class="slds-col slds-size_1-of-1 slds-p-bottom_small">
+                            <lightning-input-field field-name="Company" required></lightning-input-field>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field field-name="Email"></lightning-input-field>
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field field-name="Phone"></lightning-input-field>
+                        </div>
+                        
+                        <!-- Lead Source -->
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field field-name="LeadSource"></lightning-input-field>
+                        </div>
+                        
+                        <!-- Rating -->
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field field-name="Rating"></lightning-input-field>
+                        </div>
+                        
+                        <!-- Status -->
+                        <div class="slds-col slds-size_1-of-1 slds-p-bottom_small">
+                            <lightning-input-field field-name="Status"></lightning-input-field>
+                        </div>
+                        
+                        <!-- Description -->
+                        <div class="slds-col slds-size_1-of-1 slds-p-bottom_small">
+                            <lightning-input-field field-name="Description"></lightning-input-field>
+                        </div>
+                    </div>
+                    
+                    <!-- Buttons -->
+                    <div class="slds-m-top_medium slds-text-align_center">
+                        <lightning-button 
+                            variant="neutral" 
+                            label="Clear" 
+                            onclick={handleReset}
+                            class="slds-m-right_small">
+                        </lightning-button>
+                        <lightning-button 
+                            variant="brand" 
+                            type="submit" 
+                            label="Capture Lead">
+                        </lightning-button>
+                    </div>
+                </lightning-record-edit-form>
+            </template>
+            
+            <!-- Success State -->
+            <template if:true={isSuccess}>
+                <div class="slds-align_absolute-center slds-p-around_large">
+                    <div class="slds-text-align_center">
+                        <lightning-icon 
+                            icon-name="utility:success" 
+                            alternative-text="Success" 
+                            size="large"
+                            class="slds-m-bottom_medium success-icon">
+                        </lightning-icon>
+                        <h2 class="slds-text-heading_medium slds-m-bottom_small">
+                            Lead Captured!
+                        </h2>
+                        <p class="slds-text-body_regular slds-m-bottom_x-small">
+                            {createdLeadName} from {createdLeadCompany}
+                        </p>
+                        <p class="slds-text-body_small slds-text-color_weak slds-m-bottom_medium">
+                            A lead score has been automatically created.
+                        </p>
+                        <lightning-button 
+                            variant="brand" 
+                            label="Capture Another Lead" 
+                            onclick={handleCaptureAnother}>
+                        </lightning-button>
+                        <lightning-button 
+                            variant="neutral" 
+                            label="View Lead" 
+                            onclick={handleViewLead}
+                            class="slds-m-left_small">
+                        </lightning-button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

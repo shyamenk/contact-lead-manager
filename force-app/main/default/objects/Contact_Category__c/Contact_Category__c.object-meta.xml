@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Categorizes contacts for better organization and prioritization by sales teams.</description>
+    <label>Contact Category</label>
+    <nameField>
+        <displayFormat>CC-{0000}</displayFormat>
+        <label>Contact Category Name</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Contact Categories</pluralLabel>
+    <sharingModel>ReadWrite</sharingModel>
+</CustomObject>

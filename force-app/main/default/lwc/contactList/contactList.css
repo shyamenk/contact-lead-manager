@@ -1,0 +1,11 @@
+:host {
+    display: block;
+}
+
+.slds-text-title_bold {
+    font-weight: 600;
+}
+
+lightning-datatable {
+    --slds-c-datatable-header-color-background: #f3f3f3;
+}

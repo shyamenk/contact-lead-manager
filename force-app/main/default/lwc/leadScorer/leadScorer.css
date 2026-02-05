@@ -1,0 +1,57 @@
+:host {
+    display: block;
+}
+
+.score-container {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+}
+
+.score-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.score-max {
+    font-size: 1rem;
+    color: #706e6b;
+}
+
+.score-hot {
+    background-color: #d4edda;
+    border: 3px solid #2e844a;
+}
+
+.score-hot .score-value {
+    color: #2e844a;
+}
+
+.score-warm {
+    background-color: #fff3cd;
+    border: 3px solid #fe9339;
+}
+
+.score-warm .score-value {
+    color: #fe9339;
+}
+
+.score-cold {
+    background-color: #f3f3f3;
+    border: 3px solid #706e6b;
+}
+
+.score-cold .score-value {
+    color: #706e6b;
+}
+
+.slds-badge_success {
+    background-color: #2e844a;
+    color: white;
+}
+
+.slds-badge_warning {
+    background-color: #fe9339;
+    color: white;
+}

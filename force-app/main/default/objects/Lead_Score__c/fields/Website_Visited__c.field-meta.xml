@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Website_Visited__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if the lead has visited the company website.</description>
+    <externalId>false</externalId>
+    <label>Website Visited</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,7 @@
+:host {
+    display: block;
+}
+
+.success-icon {
+    --slds-c-icon-color-foreground-default: #2e844a;
+}
